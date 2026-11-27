@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div id="display">
+        <div id="historico"></div>
+            <input type="text" id="visor" value="0" readonly>
+        </div>
+
+ <!--Botões da calculadora parte superior-->
+        <section id="botoes">
+            <input type="button" value="C" id="limpar" class="funcao">
+            <input type="button" value="÷" class="operador" data-op="/">
+            <input type="button" value="×" class="operador" data-op="*">
+            <input type="button" value="−" class="operador" data-op="-">
+
+<!--Botões da calculador parte numérica-->
+            <input type="button" value="7" class="numero">
+            <input type="button" value="8" class="numero">
+            <input type="button" value="9" class="numero">
+            <input type="button" value="+" class="operador" data-op="+">
+
+            <input type="button" value="4" class="numero">
+            <input type="button" value="5" class="numero">
+            <input type="button" value="6" class="numero">
+            <input type="button" value="=" id="igual" class="igual">
+
+            <input type="button" value="1" class="numero">
+            <input type="button" value="2" class="numero">
+            <input type="button" value="3" class="numero">
+
+<!--Novos botoes-->
+            <input type="button" value="±" id="sinal" class="funcao">
+            <input type="button" value="0" class="numero zero">
+            <input type="button" value="." class="numero">
+            <input type="button" value="⌫" id="apagar" class="funcao">
+        </section>
+    </main>
+
+    <!--Interação da calculadora-->
+    <script src="script.js"></script>
+</body>
+</html>

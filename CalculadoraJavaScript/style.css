@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #565655;
+}
+
+main {
+    width: 18rem;
+    margin: 3rem auto;
+    padding: 1rem;
+    background-color: #2b2720;
+    border-radius: 0.8rem;
+}
+
+#display {
+    margin-bottom: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #b0b0a5;
+    border-radius: 0.5rem;
+}
+
+#historico {
+    height: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    text-align: right;
+    color: #c1e6ec;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+#visor {
+    width: 100%;
+    height: 3rem;
+    padding: 0;
+    font-size: 2.2rem;
+    text-align: right;
+    color: #fff;
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+#botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+}
+
+#botoes input {
+    height: 3.5rem;
+    font-size: 1.3rem;
+    color: #171717;
+    background-color: #f0ddbd;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+
+#botoes input:hover {
+    filter: brightness(1.2);
+}
+
+.operador {
+    background-color: #f8cb6a !important;
+}
+
+.funcao {
+    background-color: #d895ef !important;
+}
+
+.igual {
+    background-color: #f8a386 !important;
+    grid-row: span 2; /* ocupa 2 linhas de altura */
+    height: auto !important;
+}
+

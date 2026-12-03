@@ -15,6 +15,9 @@ let operador = null;           // + - * /
 let simboloOperador = "";
 let novoNumero = true;          //o proximo digito começa um novo numero
 
+//teclado do computador
+let teclasNumero = "0123456789.";
+let simbolos = {"+": "+", "-": "-", "*":"x", "/": "÷"};
 
 
 //Função para digitar os numeros
@@ -141,6 +144,42 @@ function trocarSinal()
     
 }
 
+
+//funçao do teclado do computador
+function lerTeclado(evento)
+{
+    let tecla = evento.key;
+
+    if (teclasNumero.includes(tecla)) {
+        digitar(tecla);
+
+    } else if (tecla === ","){
+        digitar(".");
+
+    } else if (simbolos[tecla] !== undefined){
+        evento.preventDefault();
+        escolherOperador(tecla, simbolos[tecla]); 
+
+    } else if (tecla === "Enter" || tecla === "="){
+        evento.preventDefault();
+        calcular();
+
+    }else if (tecla === "Backspace"){
+        apagar();
+
+    } else if (tecla === "Espace"){
+        limpar();
+    }else if (tecla === "t"){
+        trocarSinal();
+
+    } else if (tecla === "c" || tecla === "C") {
+        limpar();
+    }
+
+}
+
+
+
 // Eventos dos botões
 for (let botao of botoesNumero) {
     botao.addEventListener('click', function() {
@@ -158,3 +197,6 @@ botaoIgual.addEventListener('click', calcular);
 botaoLimpar.addEventListener('click', limpar);
 botaoApagar.addEventListener('click', apagar);
 botaoSinal.addEventListener('click', trocarSinal);
+
+document.addEventListener('keydown', lerTeclado);
+    //console.log(evento.key);
